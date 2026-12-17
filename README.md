@@ -1,5 +1,7 @@
 ## Hi there 👋
 
+![C++, Python, Shell, MySQL, Linux](https://skillicons.dev/icons?i=cpp,py,bash,mysql,linux)
+
 <!--
 **shiyufei-tc/shiyufei-tc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
