@@ -1,9 +1,9 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;section=header&amp;color=0:E887A6,50:BE83CC,100:8189DF&amp;height=205&amp;text=ShiYuFei-Tc&amp;fontSize=60&amp;fontColor=FFFFFF&amp;fontAlignY=37" alt="ShiYuFei-Tc" />
+  <img width="100%" src="./assets/05-Caveat.svg" alt="ShiYuFei-Tc" />
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,py,bash,mysql,linux" alt="C++, Python, Shell, MySQL, Linux" />
+  <img src="https://skillicons.dev/icons?i=cpp,py,bash,mysql,linux,neovim,arch,cmake,vscode" alt="C++, Python, Shell, MySQL, Linux, Neovim, Arch Linux, CMake, VS Code" />
 </p>
 
 <p align="center">
